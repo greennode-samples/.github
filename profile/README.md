@@ -14,6 +14,8 @@ Every repository is a complete, deployable example. Each one comes with a step-b
 | [**sample-byo-agent-mcp-gateway**](https://github.com/GreenNode-Samples/sample-byo-agent-mcp-gateway) | Bring your own agent, running outside AgentBase | Call MCP Gateway with **IAM or JWT** auth from a CLI, a LangGraph agent, **Claude Desktop** or **Cursor** |
 | [**sample-onprem-mcp-vpn**](https://github.com/GreenNode-Samples/sample-onprem-mcp-vpn) | Internal ERP/HR MCP server in **your data center** | **VPN Site-to-Site** (IPsec, strongSwan) · Private MCP Gateway with Route CIDRs · firewall rules and a lab guide |
 | [**sample-multi-agent-a2a**](https://github.com/greennode-samples/sample-multi-agent-a2a) | Multi-agent "Trip Concierge" orchestrator | Delegates in parallel over **A2A** to travel-buddy and zalo-restaurant · MCP tools through the MCP Gateway · agent-card discovery · streaming progress |
+| [**sample-enterprise-assistant-oauth**](https://github.com/GreenNode-Samples/sample-enterprise-assistant-oauth) | Enterprise assistant that **acts as the signed-in user** | **OIDC** sign-in (Keycloak) · **JWT** inbound auth at the MCP Gateway · **OAuth 3LO** to GitHub as the user · Policy Group with conditions on claims and tool arguments · human-in-the-loop approval of every write |
+| [**sample-greennode-agentbase-builder-skills**](https://github.com/GreenNode-Samples/sample-greennode-agentbase-builder-skills) | Skills that teach coding agents to build on AgentBase | Agent skills for **Claude Code / Codex** — scaffold, memory, identity, MCP Gateway, policy, deploy |
 
 ## Find a sample by scenario
 
@@ -26,6 +28,8 @@ Every repository is a complete, deployable example. Each one comes with a step-b
 | Reach an MCP server on-premises over VPN or Interconnect | [sample-onprem-mcp-vpn](https://github.com/GreenNode-Samples/sample-onprem-mcp-vpn) |
 | Use MCP Gateway from an agent that does not run on AgentBase | [sample-byo-agent-mcp-gateway](https://github.com/GreenNode-Samples/sample-byo-agent-mcp-gateway) |
 | Compose several agents into one system (agent-to-agent delegation) | [sample-multi-agent-a2a](https://github.com/greennode-samples/sample-multi-agent-a2a) |
+| Make an agent act as the signed-in enterprise user (SSO, per-user permissions, approvals) | [sample-enterprise-assistant-oauth](https://github.com/GreenNode-Samples/sample-enterprise-assistant-oauth) |
+| Teach my coding agent (Claude Code, Codex) to build agents on AgentBase | [sample-greennode-agentbase-builder-skills](https://github.com/GreenNode-Samples/sample-greennode-agentbase-builder-skills) |
 | Understand how Runtime, LLM, Memory and MCP Gateway connect on the network | [sample-travel-buddy/docs/network](https://github.com/GreenNode-Samples/sample-travel-buddy/tree/main/docs/network) |
 
 ## How the pieces fit together
