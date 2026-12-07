@@ -13,7 +13,7 @@ a step-by-step console setup guide, tests and CI. All samples are released under
 | Product | What the samples show |
 |---|---|
 | **[AI Platform · AgentBase](https://greennode.ai/product/agentbase)** | Build, deploy and connect AI agents and MCP servers: agent runtime (LangGraph), long-term memory, the MCP Gateway with IAM/JWT/OAuth auth, Policy Groups, multi-agent A2A, enterprise SSO. **8 samples** |
-| **[Compute · vServer](https://greennode.ai/product/cpu-instances)** | Measure real NVMe volume throughput and IOPS, and pick the right volume type for your workload. **1 sample** |
+| **[Compute · vServer](https://greennode.ai/product/cpu-instances)** | Measure real NVMe volume throughput and IOPS, and self-host an **LLM gateway** (LiteLLM in front of MaaS) with keys, budgets and TLS. **2 samples** |
 | **[Kubernetes · VKS](https://greennode.ai/product/vks)** | Install the NVIDIA GPU Operator and HAMi, and share one GPU between pods with hard VRAM limits. **1 sample** |
 | **[Databases · vDB](https://greennode.ai/product/vdb-redis)** | Production topologies you can prove: Redis HA with Sentinel, MariaDB Galera behind MaxScale. **2 samples** |
 | **[Networking · VPC / VPN](https://greennode.ai/product/vpn-site-to-site)** | Reach an on-premises service over VPN Site-to-Site through a Private MCP Gateway. **1 sample** |
@@ -35,6 +35,7 @@ a step-by-step console setup guide, tests and CI. All samples are released under
 | [sample-onprem-mcp-vpn](https://github.com/greennode-samples/sample-onprem-mcp-vpn) | AgentBase · Networking | Internal ERP/HR MCP server in **your data center** reached over **VPN Site-to-Site** (IPsec, strongSwan) and a Private MCP Gateway | Python |
 | [sample-greennode-agentbase-builder-skills](https://github.com/greennode-samples/sample-greennode-agentbase-builder-skills) | AgentBase | **Agent skills** that teach coding agents (Claude Code, Codex) to scaffold, deploy and operate on AgentBase | Python |
 | [sample-vserver-volume-benchmark](https://github.com/greennode-samples/sample-vserver-volume-benchmark) | vServer | **fio sweep** for NVMe volumes: measured throughput/IOPS ceilings per volume type, and the common fio mistakes | Shell |
+| [sample-vserver-litellm-gateway](https://github.com/greennode-samples/sample-vserver-litellm-gateway) | vServer · MaaS | **LiteLLM gateway** on one vServer: virtual keys, budgets, model fallbacks, spend tracking, Caddy TLS | Docker |
 | [sample-vks-gpu-hami](https://github.com/greennode-samples/sample-vks-gpu-hami) | VKS | NVIDIA **GPU Operator + HAMi** in one command, then prove two pods share one GPU with hard VRAM limits | Shell |
 | [sample-redis-ha-sentinel](https://github.com/greennode-samples/sample-redis-ha-sentinel) | vDB | **Redis HA**: 1 master, N replicas, 3 Sentinels, with a failover test that proves it | Shell |
 | [sample-mariadb-galera-maxscale](https://github.com/greennode-samples/sample-mariadb-galera-maxscale) | vDB | **MariaDB Galera** (3 nodes) behind **MaxScale** read/write split, with a failover test that proves it | Shell |
@@ -53,6 +54,7 @@ a step-by-step console setup guide, tests and CI. All samples are released under
 | Make an agent act as the signed-in enterprise user (SSO, per-user permissions, approvals) | [sample-enterprise-assistant-oauth](https://github.com/greennode-samples/sample-enterprise-assistant-oauth) |
 | Teach my coding agent (Claude Code, Codex) to build on AgentBase | [sample-greennode-agentbase-builder-skills](https://github.com/greennode-samples/sample-greennode-agentbase-builder-skills) |
 | Size an NVMe volume for a database or a log pipeline | [sample-vserver-volume-benchmark](https://github.com/greennode-samples/sample-vserver-volume-benchmark) |
+| Give my team one LLM endpoint with keys, budgets and fallbacks | [sample-vserver-litellm-gateway](https://github.com/greennode-samples/sample-vserver-litellm-gateway) |
 | Share one GPU between several pods on Kubernetes | [sample-vks-gpu-hami](https://github.com/greennode-samples/sample-vks-gpu-hami) |
 | Run Redis or MariaDB with a real failover | [sample-redis-ha-sentinel](https://github.com/greennode-samples/sample-redis-ha-sentinel) · [sample-mariadb-galera-maxscale](https://github.com/greennode-samples/sample-mariadb-galera-maxscale) |
 | Understand how Runtime, LLM, Memory and MCP Gateway connect on the network | [sample-travel-buddy/docs/network](https://github.com/greennode-samples/sample-travel-buddy/tree/main/docs/network) |
